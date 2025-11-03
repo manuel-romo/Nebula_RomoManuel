@@ -1,24 +1,18 @@
+<%-- 
+    Document   : index.jsp
+    Created on : 2 nov 2025, 08:21:45
+    Author     : Romo López Manuel - ID: 00000253080
+--%>
+
+<%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
-
-<!--
-Manuel Romo López
-ID: 00000253080
--->
-
 <html>
     <head>
         <title>Términos y condiciones - Nébula</title>
         <meta charset="UTF-8">
     </head>
     <body>
-         <nav>
-            <a href="./index.html"><img src="./imgs/nebula-03.svg" height="80px"></a>
-            <ul>
-                <li><a href="./about.html">Nosotros</a></li>
-                <li><a href="./comunidad.html">Comunidad</a></li>
-                <li><a href="./registro.html">Registro</a></li>
-            </ul>  
-        </nav>  
+        <%@include file="/WEB-INF/fragments/navbar.jspf"%> 
         <header>
             <h1>Términos y condiciones</h1>
         </header>
@@ -32,18 +26,8 @@ ID: 00000253080
                 <li>Duis eu tellus non ligula ornare venenatis. Sed fringilla lorem dui, quis pellentesque augue scelerisque eget. Sed vitae ultricies mauris.</li>
             </ol>
         </main>
-        <footer>
-            <div>
-                Síguenos en nuestras redes
-                <div>
-                    <a href="https://www.instagram.com/" target="_blank">Instagram</a>
-                    <a href="https://www.youtube.com/" target="_blank">YouTube</a>
-                    <a href="https://www.facebook.com/" target="_blank">Facebook</a>
-                    <a href="https://www.tiktok.com/explore" target="_blank">TikTok</a>
-                </div>
-            </div>
-            <p>Copyright Nébula 2025</p>s
-            <a href="./tyc.html" target="_blank">Términos y condiciones</a>
-        </footer>
+        
+        <%@include file="/WEB-INF/fragments/footer.jspf" %>
+        
     </body>
 </html>

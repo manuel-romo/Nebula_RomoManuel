@@ -18,10 +18,21 @@ body{
     --color-correo-electronico:#EDC2EA;
     --color-filas-pares-tabla-usuarios:#6185B8;
     --color-borde-tabla-usuarios:#919191;
+    font-size: 0.7rem;
 }
 
 nav{
-    padding: 10px;
+    padding: 10px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    position: fixed;
+    top: 0;
+    width:100%;
+    height: 110px;
+    background-color: var(--bg-color-dark);
+    box-sizing: border-box;
+    z-index:1;
 }
 
 nav .logo{
@@ -36,10 +47,16 @@ nav a{
     font-family: "Alan Sans", sans-serif;
     color: var(--nav-links);
     font-weight: 600;
+    transition-duration: 0.2s;
+}
+
+nav a:hover{
+    color:var(--nav-links-hover);
 }
 
 nav ul{
     display: inline;
+    align-content: center;
 }
 
 nav li{
@@ -49,6 +66,7 @@ nav li{
 }
 
 header{ 
+    padding-top: 110px;
     position:relative;
 }
 
@@ -65,7 +83,7 @@ header h1{
     left: 50px;
     font-family: "Alan Sans", sans-serif;
     width: 60%;
-    font-size: 4rem;
+    font-size: 3.5rem;
 }
 
 header span{
@@ -80,24 +98,41 @@ header span{
     
     margin-top: 30px;
     padding: 20px;
-    display: inline;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
     
 }
 
 article{
-    width: 30%;
     min-width:270px;
     padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-items: start;
 }
 
 article img{
     display: block;
-    margin:auto;
+    margin: 0 auto;
     width: 80%;
     max-width: 300px;
     object-fit: cover;
     aspect-ratio: 1 / 1;
     object-position: top;
+}
+
+article p{
+    padding: 10px 0;
+    width: 80%;
+    max-width: 300px;
+    margin: 10px auto;
+    text-align: center;
+}
+
+article h3{
+    margin-top: 15px;
+    color:var(--highlight);
 }
 
 #seccion_formulario_registro{
@@ -226,6 +261,64 @@ input:user-invalid{
     background-size: cover;
     background-repeat: no-repeat;
 }
+    
+    
+#h1_acerca{
+    padding:4% 8% 4% 4%;
+    position: static;
+    top:30%;
+    left: 50px;
+    font-family: "Alan Sans", sans-serif;
+    width: 60%;
+    font-size: 4rem;
+}
+
+.h2_planes_precios{
+    text-align: center;
+}
+
+
+.planes_precios{
+    
+    display: flex;
+    width: 80%;
+    margin:auto;
+    display:flex;
+    margin-bottom: 30px;
+}
+
+.planes_precios > div{
+    
+   flex-direction: column;
+   
+}
+
+.div_precio{
+    display:flex;
+    align-items: baseline;
+}
+
+.span_precio{
+    color:var(--highlight);
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.span_texto{
+    font-style: italic;
+}
+
+.section_frame{
+    display: flex;
+    justify-content: center;
+}
+
+.newsletter{
+    display:flex;
+    justify-content: center;
+    margin: 90px 0 0 0;
+    column-gap: 5px;
+}
 
 #h1_comunidad{
     padding:8% 8% 2% 8%;
@@ -288,7 +381,7 @@ input:user-invalid{
 }
 
 footer{
-    padding:2% 0;
+    padding:4% 0;
     text-align: center;
 }
 

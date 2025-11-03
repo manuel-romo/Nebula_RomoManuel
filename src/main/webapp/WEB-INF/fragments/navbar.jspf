@@ -1,0 +1,15 @@
+
+
+<%-- 
+    Document   : index.jsp
+    Created on : 2 nov 2025, 08:35:37
+    Author     : Romo López Manuel - ID: 00000253080
+--%>
+<nav>
+    <a href="./index.jsp" class = "logo"><img src="./imgs/nebula-03.svg"></a>
+    <ul>
+        <li><a href="./about.jsp">Nosotros</a></li>
+        <li><a href="./comunidad.jsp">Comunidad</a></li>
+        <li><a href="./registro.jsp">Regístrate</a></li>
+    </ul>  
+</nav>  

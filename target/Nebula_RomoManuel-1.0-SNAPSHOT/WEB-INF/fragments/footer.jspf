@@ -1,0 +1,20 @@
+
+<%-- 
+    Document   : index.jsp
+    Created on : 2 nov 2025, 08:32:12
+    Author     : Romo López Manuel - ID: 00000253080
+--%>
+
+<footer>
+    <div>
+        Síguenos en nuestras redes
+        <div class = "div_enlaces_redes_sociales">
+            <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+            <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+            <a href="https://www.tiktok.com/explore" target="_blank">TikTok</a>
+        </div>
+    </div>
+    <p>Copyright Nébula 2025</p>
+    <a href="./tyc.html" target="_blank">Términos y condiciones</a>
+</footer>
